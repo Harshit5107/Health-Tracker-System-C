@@ -1,0 +1,117 @@
+                                                            Date  =  (11)/(11)/(2025)
+
+
+
+You Today Steps                              =  6000
+Your Today Calories Burned                   =  234.86
+
+Your Daily Minimum Water Intake              =  2.06
+Your Daily Maximum Water Intake              =  2.40
+Your Daily Water Intake                      =  2.50
+You Drink Too Much Water Try To Drink Less Water
+
+Your Daily Sleep Hours                       =  12.00
+You are sleeping too much,please sleep less
+
+
+Food Name[1]                                 =  pizza
+Food Calories[1]                             =  150.00
+
+Food Name[2]                                 =  chinese
+Food Calories[2]                             =  550.00
+
+Your Total Calories By Food                  =  700.00
+Your Today Balanced Calories Before Exercise =  465.14
+
+Exercise                                     =  Walking
+Time Duration                                =  1.00
+
+Exercise                                     =  Swimiing
+Time Duration                                =  1.00
+
+
+Your Total Burned Calories By Exercise      =  650.75
+Your Total Burned Calories After Exercise   =  885.61
+
+Your Balance Calories After Exercise        =  -185.61
+
+Your Average Heart Rate                     =  90.00
+Maximum Heart Rate                          =  100
+Minimum Heart Rate                          =  76
+
+
+
+                                                            Date  =  (12)/(11)/(2025)
+
+
+
+You Today Steps                              =  8000
+Your Today Calories Burned                   =  313.14
+
+Your Daily Minimum Water Intake              =  2.06
+Your Daily Maximum Water Intake              =  2.40
+Your Daily Water Intake                      =  2.80
+You Drink Too Much Water Try To Drink Less Water
+
+Your Daily Sleep Hours                       =  9.00
+Your Sleep Hours Are Correct
+
+
+Food Name[1]                                 =  chinese
+Food Calories[1]                             =  560.00
+
+Food Name[2]                                 =  punjabi
+Food Calories[2]                             =  150.00
+
+Your Total Calories By Food                  =  710.00
+Your Today Balanced Calories Before Exercise =  396.86
+
+Exercise                                     =  Other
+Time Duration                                =  2.00
+
+
+Your Total Burned Calories By Exercise      =  685.00
+Your Total Burned Calories After Exercise   =  998.14
+
+Your Balance Calories After Exercise        =  -288.14
+
+Your Average Heart Rate                     =  73.60
+Maximum Heart Rate                          =  100
+Minimum Heart Rate                          =  10
+
+
+
+                                                            Date  =  (13)/(11)/(2025)
+
+
+
+You Today Steps                              =  8000
+Your Today Calories Burned                   =  313.14
+
+Your Daily Minimum Water Intake              =  2.06
+Your Daily Maximum Water Intake              =  2.40
+Your Daily Water Intake                      =  2.50
+You Drink Too Much Water Try To Drink Less Water
+
+Your Daily Sleep Hours                       =  8.00
+Your Sleep Hours Are Correct
+
+
+Food Name[1]                                 =  dahi vada
+Food Calories[1]                             =  890.00
+
+Your Total Calories By Food                  =  890.00
+Your Today Balanced Calories Before Exercise =  576.86
+
+
+Your Total Burned Calories By Exercise      =  0.00
+Your Total Burned Calories After Exercise   =  313.14
+
+Your Balance Calories After Exercise        =  576.86
+
+Your Average Heart Rate                     =  86.20
+Maximum Heart Rate                          =  89
+Minimum Heart Rate                          =  84
+
+
+

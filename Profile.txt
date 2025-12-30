@@ -1,0 +1,27 @@
+****************************************     Your Health Profile     ***************************************
+
+
+Your Name        =  bhalani harshit
+
+Your age         =  18
+
+Your Gender      =  Male
+
+Your Weight      =  68.50
+
+Your Height      =  1.78
+
+Your Blood Group =  O+
+
+Your Birth Date  =  (5)/(10)/(2007)
+
+Your User_Id     =  Harshit5107
+
+Your Password    =  Kano@5107
+
+Your BMI         =  21.62
+
+Your Weight Is Normal
+
+
+
